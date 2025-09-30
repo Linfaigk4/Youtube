@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+env/
+youtube/lib/
+youtube/lib64/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
